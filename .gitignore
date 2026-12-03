@@ -1,0 +1,15 @@
+# Abaikan file dataset besar dan gambar
+*.zip
+*.jpg
+*.jpeg
+*.png
+dataset_final_4000/
+dataset_crop_bersih/
+dataset_mentah*/
+
+# Abaikan environment dan cache Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+.ipynb_checkpoints/
