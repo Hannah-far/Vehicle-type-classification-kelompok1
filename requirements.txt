@@ -9,3 +9,7 @@ torch
 torchvision
 streamlit
 gdown
+ultralytics
+pyyaml
+tqdm
+ipython
